@@ -14,7 +14,7 @@
 ## 🚀 Быстрый старт
 
 ### 1. Клонируйте репозиторий
-git clone https://github.com/your-username/wildberries-parser.git
+git clone https://github.com/AlexiaMoral/wildberries-parser.git
 cd wildberries-parser
 
 ### 2. Установите зависимости
